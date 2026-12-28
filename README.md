@@ -12,8 +12,6 @@
 
 **Stack:** Python, Jupyter / Google Colab, OpenAI Whisper, Google Translate, Coqui XTTS v2, video-retalking, Wav2Lip
 
-<!-- Add a before/after demo GIF here, e.g. ![Demo](demo.gif). It is the single most effective thing you can add. -->
-
 ## What it does
 
 Upload a video, pick a target language, and get back the same video where the speaker appears to speak that language, in their own voice, with matching lip movements.
