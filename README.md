@@ -7,7 +7,9 @@
 ![Forks](https://img.shields.io/github/forks/pranauv1/AI-Video-Translation?style=flat)
 
 **Status:** Archived, no longer maintained. Forks are welcome.
+
 **Built:** 2023
+
 **Stack:** Python, Jupyter / Google Colab, OpenAI Whisper, Google Translate, Coqui XTTS v2, video-retalking, Wav2Lip
 
 <!-- Add a before/after demo GIF here, e.g. ![Demo](demo.gif). It is the single most effective thing you can add. -->
